@@ -1,0 +1,37 @@
+2026-01-05 05:52:31 [main] INFO  c.m.d.t.t.k.s.TwitterToKafkaServiceApplication - Starting TwitterToKafkaServiceApplication using Java 17.0.15 with PID 5268 (C:\Dhana\_WORKSPACE\udemy\event-driven-microservices-spring-boot-kafka-and-elasticsearch\microservices-demo\twitter-to-kafka-service\target\classes started by dhana in C:\Dhana\_WORKSPACE\udemy\event-driven-microservices-spring-boot-kafka-and-elasticsearch\microservices-demo)
+2026-01-05 05:52:31 [main] INFO  c.m.d.t.t.k.s.TwitterToKafkaServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-01-05 05:52:32 [main] INFO  c.m.d.t.t.k.s.TwitterToKafkaServiceApplication - Started TwitterToKafkaServiceApplication in 2.105 seconds (process running for 3.346)
+2026-01-05 05:52:32 [main] INFO  c.m.d.t.t.k.s.TwitterToKafkaServiceApplication - App starts...
+2026-01-05 05:52:32 [main] INFO  c.m.d.t.t.k.s.TwitterToKafkaServiceApplication - [Java, Microservices, Spring, Kafka, Elasticsearch]
+2026-01-05 05:55:34 [main] INFO  c.m.d.t.t.k.s.TwitterToKafkaServiceApplication - Starting TwitterToKafkaServiceApplication using Java 17.0.15 with PID 9580 (C:\Dhana\_WORKSPACE\udemy\event-driven-microservices-spring-boot-kafka-and-elasticsearch\microservices-demo\twitter-to-kafka-service\target\classes started by dhana in C:\Dhana\_WORKSPACE\udemy\event-driven-microservices-spring-boot-kafka-and-elasticsearch\microservices-demo)
+2026-01-05 05:55:34 [main] INFO  c.m.d.t.t.k.s.TwitterToKafkaServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-01-05 05:55:36 [main] INFO  c.m.d.t.t.k.s.TwitterToKafkaServiceApplication - Started TwitterToKafkaServiceApplication in 2.45 seconds (process running for 4.024)
+2026-01-05 05:55:36 [main] INFO  c.m.d.t.t.k.s.TwitterToKafkaServiceApplication - App starts...
+2026-01-05 05:55:36 [main] INFO  c.m.d.t.t.k.s.TwitterToKafkaServiceApplication - [Java, Microservices, Spring, Kafka, Elasticsearch]
+2026-01-05 05:55:36 [main] INFO  c.m.d.t.t.k.s.TwitterToKafkaServiceApplication - Welcome to Twitter To Kafka Service
+2026-01-05 18:14:55 [main] INFO  c.m.d.t.t.k.s.TwitterToKafkaServiceApplication - Starting TwitterToKafkaServiceApplication using Java 17.0.15 with PID 3120 (C:\Dhana\_WORKSPACE\udemy\event-driven-microservices-spring-boot-kafka-and-elasticsearch\microservices-demo\twitter-to-kafka-service\target\classes started by dhana in C:\Dhana\_WORKSPACE\udemy\event-driven-microservices-spring-boot-kafka-and-elasticsearch\microservices-demo)
+2026-01-05 18:14:55 [main] INFO  c.m.d.t.t.k.s.TwitterToKafkaServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-01-05 18:14:57 [main] INFO  c.m.d.t.t.k.s.TwitterToKafkaServiceApplication - Started TwitterToKafkaServiceApplication in 3.234 seconds (process running for 5.05)
+2026-01-05 18:14:57 [main] INFO  c.m.d.t.t.k.s.TwitterToKafkaServiceApplication - App starts...
+2026-01-05 18:14:57 [main] INFO  c.m.d.t.t.k.s.TwitterToKafkaServiceApplication - [Java, Microservices, Spring, Kafka, Elasticsearch]
+2026-01-05 18:14:57 [main] INFO  c.m.d.t.t.k.s.TwitterToKafkaServiceApplication - Welcome to Twitter To Kafka Service
+2026-01-05 18:14:57 [main] INFO  c.m.d.t.t.k.s.r.i.TwitterKafkaStreamRunner - Started filtering twitter stream for keywords [Java, Microservices, Spring, Kafka, Elasticsearch]
+2026-01-05 18:14:57 [Twitter Stream consumer /  [1][initializing]] INFO  twitter4j.TwitterStreamImpl - Establishing connection.
+2026-01-05 18:14:59 [Twitter Stream consumer /  [1][Establishing connection]] INFO  twitter4j.TwitterStreamImpl - https://stream.twitter.com/1.1/statuses/filter.json
+2026-01-05 18:14:59 [Twitter Stream consumer /  [1][Establishing connection]] INFO  twitter4j.TwitterStreamImpl - Waiting for 250 milliseconds
+2026-01-05 18:14:59 [Twitter Stream consumer /  [1][Waiting for 250 milliseconds]] INFO  twitter4j.TwitterStreamImpl - Establishing connection.
+2026-01-05 18:14:59 [Twitter Stream consumer /  [1][Establishing connection]] INFO  twitter4j.TwitterStreamImpl - https://stream.twitter.com/1.1/statuses/filter.json
+2026-01-05 18:14:59 [Twitter Stream consumer /  [1][Establishing connection]] INFO  twitter4j.TwitterStreamImpl - Waiting for 500 milliseconds
+2026-01-05 18:15:00 [Twitter Stream consumer /  [1][Waiting for 500 milliseconds]] INFO  twitter4j.TwitterStreamImpl - Establishing connection.
+2026-01-05 18:15:00 [Twitter Stream consumer /  [1][Establishing connection]] INFO  twitter4j.TwitterStreamImpl - https://stream.twitter.com/1.1/statuses/filter.json
+2026-01-05 18:15:00 [Twitter Stream consumer /  [1][Establishing connection]] INFO  twitter4j.TwitterStreamImpl - Waiting for 1000 milliseconds
+2026-01-05 18:15:01 [Twitter Stream consumer /  [1][Waiting for 1000 milliseconds]] INFO  twitter4j.TwitterStreamImpl - Establishing connection.
+2026-01-05 18:15:01 [Twitter Stream consumer /  [1][Establishing connection]] INFO  twitter4j.TwitterStreamImpl - https://stream.twitter.com/1.1/statuses/filter.json
+2026-01-05 18:15:01 [Twitter Stream consumer /  [1][Establishing connection]] INFO  twitter4j.TwitterStreamImpl - Waiting for 2000 milliseconds
+2026-01-05 18:15:03 [Twitter Stream consumer /  [1][Waiting for 2000 milliseconds]] INFO  twitter4j.TwitterStreamImpl - Establishing connection.
+2026-01-05 18:15:03 [Twitter Stream consumer /  [1][Establishing connection]] INFO  twitter4j.TwitterStreamImpl - https://stream.twitter.com/1.1/statuses/filter.json
+2026-01-05 18:15:03 [Twitter Stream consumer /  [1][Establishing connection]] INFO  twitter4j.TwitterStreamImpl - Waiting for 4000 milliseconds
+2026-01-05 18:15:07 [Twitter Stream consumer /  [1][Waiting for 4000 milliseconds]] INFO  twitter4j.TwitterStreamImpl - Establishing connection.
+2026-01-05 18:15:08 [Twitter Stream consumer /  [1][Establishing connection]] INFO  twitter4j.TwitterStreamImpl - https://stream.twitter.com/1.1/statuses/filter.json
+2026-01-05 18:15:08 [Twitter Stream consumer /  [1][Establishing connection]] INFO  twitter4j.TwitterStreamImpl - Waiting for 8000 milliseconds
+2026-01-05 18:15:10 [SpringApplicationShutdownHook] INFO  c.m.d.t.t.k.s.r.i.TwitterKafkaStreamRunner - Closing twitter stream!
